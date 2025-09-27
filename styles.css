@@ -1,0 +1,90 @@
+body{
+ display: flex;
+   align-items: center;
+    justify-content: center;
+    background-color: rgb(92, 88, 88);
+}
+
+.container{
+    background-color:purple;
+    width: 1400px;
+    height: 700px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap:40px
+ 
+  
+}
+
+.card1{
+    
+    width: 350px;
+    height:600px;
+    background-color: blue;
+    outline: 10px solid orangered;
+    border-radius: 15px;
+   position: relative;
+  
+   
+}
+.card2{
+    width: 350px;
+    height:600px;
+    background-color: blue;
+    outline: 10px solid orangered;
+    border-radius: 15px;
+   position: relative;
+  
+    
+}
+.card3{
+    width: 350px;
+    height:600px;
+    background-color: blue;
+    outline: 10px solid orangered;
+    border-radius: 15px;
+   position: relative;
+  
+   
+}
+.image{
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+    
+}
+.textb{
+    
+    border:2px solid rgb(92, 88, 88);
+    position:absolute;
+    text-align: center;
+    color: white;
+    background-color: rgb(92, 88, 88);
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+    outline: 12px solid rgb(92, 88, 88);
+    
+
+}
+h2{
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+.btn{
+    margin-top: 25px;
+    background-color: orange;
+    padding: 12px;
+    border-radius: 5px;
+}
+.btn:hover{
+    background-color: orangered;
+}
+@media (max-width: 1200px) {
+  .container {
+    flex-direction: column;
+    width: 100%;   
+    height: auto;  
+  }
+}
